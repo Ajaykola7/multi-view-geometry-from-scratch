@@ -1,0 +1,493 @@
+{
+ "scenes_per_setting": 100,
+ "normalising": {
+  "0.0": {
+   "normalised": {
+    "rotation_deg": 0.0,
+    "direction_deg": 0.0,
+    "direction_within_5_deg": 1.0
+   },
+   "pixels as they are": {
+    "rotation_deg": 0.0,
+    "direction_deg": 0.0,
+    "direction_within_5_deg": 1.0
+   }
+  },
+  "0.1": {
+   "normalised": {
+    "rotation_deg": 0.025604063119840433,
+    "direction_deg": 0.1886614242597921,
+    "direction_within_5_deg": 1.0
+   },
+   "pixels as they are": {
+    "rotation_deg": 0.029477686400332118,
+    "direction_deg": 0.20962447824721098,
+    "direction_within_5_deg": 1.0
+   }
+  },
+  "0.5": {
+   "normalised": {
+    "rotation_deg": 0.1282433900838768,
+    "direction_deg": 0.9711315909659033,
+    "direction_within_5_deg": 1.0
+   },
+   "pixels as they are": {
+    "rotation_deg": 0.2384491735800831,
+    "direction_deg": 2.400046739252054,
+    "direction_within_5_deg": 0.77
+   }
+  },
+  "1.0": {
+   "normalised": {
+    "rotation_deg": 0.25820355233838277,
+    "direction_deg": 1.9270217339563072,
+    "direction_within_5_deg": 0.95
+   },
+   "pixels as they are": {
+    "rotation_deg": 0.8076014385823496,
+    "direction_deg": 9.643423971621193,
+    "direction_within_5_deg": 0.29
+   }
+  },
+  "2.0": {
+   "normalised": {
+    "rotation_deg": 0.5176906381515797,
+    "direction_deg": 3.7717437150596096,
+    "direction_within_5_deg": 0.61
+   },
+   "pixels as they are": {
+    "rotation_deg": 2.560678798499456,
+    "direction_deg": 36.239083643177295,
+    "direction_within_5_deg": 0.04
+   }
+  }
+ },
+ "matches": {
+  "8": {
+   "eight-point": {
+    "rotation_deg": 2.4442821095221205,
+    "direction_deg": 32.635528561697754,
+    "direction_within_5_deg": 0.15
+   },
+   "then polished": {
+    "rotation_deg": 0.5216181027832031,
+    "direction_deg": 8.282039086564467,
+    "direction_within_5_deg": 0.41
+   }
+  },
+  "12": {
+   "eight-point": {
+    "rotation_deg": 0.8593879151712723,
+    "direction_deg": 6.5468738625815135,
+    "direction_within_5_deg": 0.34
+   },
+   "then polished": {
+    "rotation_deg": 0.24165690452994018,
+    "direction_deg": 2.071885006770061,
+    "direction_within_5_deg": 0.85
+   }
+  },
+  "20": {
+   "eight-point": {
+    "rotation_deg": 0.3892565705689155,
+    "direction_deg": 3.44469916564037,
+    "direction_within_5_deg": 0.71
+   },
+   "then polished": {
+    "rotation_deg": 0.18073662200281865,
+    "direction_deg": 1.5334595436805825,
+    "direction_within_5_deg": 0.95
+   }
+  },
+  "50": {
+   "eight-point": {
+    "rotation_deg": 0.19097341404529553,
+    "direction_deg": 1.5557483970385602,
+    "direction_within_5_deg": 0.98
+   },
+   "then polished": {
+    "rotation_deg": 0.08936900477169396,
+    "direction_deg": 0.7871390971707823,
+    "direction_within_5_deg": 1.0
+   }
+  },
+  "200": {
+   "eight-point": {
+    "rotation_deg": 0.08228756077564539,
+    "direction_deg": 0.5652817599310709,
+    "direction_within_5_deg": 1.0
+   },
+   "then polished": {
+    "rotation_deg": 0.044434126065821686,
+    "direction_deg": 0.2694939657870504,
+    "direction_within_5_deg": 1.0
+   }
+  },
+  "1000": {
+   "eight-point": {
+    "rotation_deg": 0.04382679464857418,
+    "direction_deg": 0.21541459931026022,
+    "direction_within_5_deg": 1.0
+   },
+   "then polished": {
+    "rotation_deg": 0.019214676043438954,
+    "direction_deg": 0.1731167633039964,
+    "direction_within_5_deg": 1.0
+   }
+  }
+ },
+ "baseline": {
+  "sideways": {
+   "0.03": {
+    "rotation_deg": 0.050132318675289264,
+    "direction_deg": 21.987264617141665,
+    "direction_within_5_deg": 0.08
+   },
+   "0.1": {
+    "rotation_deg": 0.04419154736052789,
+    "direction_deg": 3.134751825340517,
+    "direction_within_5_deg": 0.64
+   },
+   "0.3": {
+    "rotation_deg": 0.039814368251576845,
+    "direction_deg": 1.0390886228928422,
+    "direction_within_5_deg": 1.0
+   },
+   "1.0": {
+    "rotation_deg": 0.044524318519748335,
+    "direction_deg": 0.29513930965294854,
+    "direction_within_5_deg": 1.0
+   },
+   "3.0": {
+    "rotation_deg": 0.041520127190681315,
+    "direction_deg": 0.12662147560570428,
+    "direction_within_5_deg": 1.0
+   }
+  },
+  "forward": {
+   "0.03": {
+    "rotation_deg": 0.07034878543621141,
+    "direction_deg": 62.2071211709086,
+    "direction_within_5_deg": 0.0
+   },
+   "0.1": {
+    "rotation_deg": 0.2567020469934149,
+    "direction_deg": 60.95288313507203,
+    "direction_within_5_deg": 0.01
+   },
+   "0.3": {
+    "rotation_deg": 0.015910623891929807,
+    "direction_deg": 0.8078490706180479,
+    "direction_within_5_deg": 0.98
+   },
+   "1.0": {
+    "rotation_deg": 0.015888151431903013,
+    "direction_deg": 0.221445161600331,
+    "direction_within_5_deg": 1.0
+   },
+   "3.0": {
+    "rotation_deg": 0.017852508367033844,
+    "direction_deg": 0.09027555421677032,
+    "direction_within_5_deg": 1.0
+   }
+  }
+ },
+ "degenerate": {
+  "a scene with depth, moving sideways": {
+   "eight-point": {
+    "rotation_deg": 0.10387095505532959,
+    "direction_deg": 0.5388505642934167,
+    "direction_within_5_deg": 1.0
+   },
+   "then polished": {
+    "rotation_deg": 0.0422776165423861,
+    "direction_deg": 0.33823320334563034,
+    "direction_within_5_deg": 1.0
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.048756748429570056,
+    "direction_deg": 0.4107381438260024,
+    "direction_within_5_deg": 1.0
+   },
+   "median_share": 0.17,
+   "flagged": 0.0
+  },
+  "a scene with depth, moving forward": {
+   "eight-point": {
+    "rotation_deg": 0.05220145557737802,
+    "direction_deg": 0.3528500040149076,
+    "direction_within_5_deg": 1.0
+   },
+   "then polished": {
+    "rotation_deg": 0.014140013867688494,
+    "direction_deg": 0.2285130345125203,
+    "direction_within_5_deg": 1.0
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.017605884189846897,
+    "direction_deg": 0.25447225482663466,
+    "direction_within_5_deg": 1.0
+   },
+   "median_share": 0.3525,
+   "flagged": 0.0
+  },
+  "a flat wall": {
+   "eight-point": {
+    "rotation_deg": 1.3998374846926702,
+    "direction_deg": 43.76369083981332,
+    "direction_within_5_deg": 0.01
+   },
+   "then polished": {
+    "rotation_deg": 0.189348058984031,
+    "direction_deg": 2.7303541245897867,
+    "direction_within_5_deg": 0.77
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.21549707416143032,
+    "direction_deg": 2.923874638557458,
+    "direction_within_5_deg": 0.7
+   },
+   "median_share": 0.975,
+   "flagged": 1.0
+  },
+  "a wall 0.5 m rough": {
+   "eight-point": {
+    "rotation_deg": 0.2623709218424991,
+    "direction_deg": 12.78283056149585,
+    "direction_within_5_deg": 0.1
+   },
+   "then polished": {
+    "rotation_deg": 0.14034805660899802,
+    "direction_deg": 1.9247470760497047,
+    "direction_within_5_deg": 0.98
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.16881096152101271,
+    "direction_deg": 2.088171123524856,
+    "direction_within_5_deg": 0.87
+   },
+   "median_share": 0.8574999999999999,
+   "flagged": 0.99
+  },
+  "a wall 2 m rough": {
+   "eight-point": {
+    "rotation_deg": 0.14489082001218895,
+    "direction_deg": 4.3878523430418195,
+    "direction_within_5_deg": 0.55
+   },
+   "then polished": {
+    "rotation_deg": 0.07090258807803872,
+    "direction_deg": 0.786401408036987,
+    "direction_within_5_deg": 1.0
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.07807083098492457,
+    "direction_deg": 0.8175929968720044,
+    "direction_within_5_deg": 1.0
+   },
+   "median_share": 0.38,
+   "flagged": 0.0
+  },
+  "a wall 5 m rough": {
+   "eight-point": {
+    "rotation_deg": 0.1139775396106398,
+    "direction_deg": 1.5704319153289505,
+    "direction_within_5_deg": 0.97
+   },
+   "then polished": {
+    "rotation_deg": 0.05089545536429781,
+    "direction_deg": 0.4726738343491853,
+    "direction_within_5_deg": 1.0
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.058542157423382105,
+    "direction_deg": 0.5448342778512811,
+    "direction_within_5_deg": 1.0
+   },
+   "median_share": 0.19,
+   "flagged": 0.0
+  },
+  "turning on the spot": {
+   "eight-point": {
+    "rotation_deg": 0.11014780097020624,
+    "direction_deg": null,
+    "direction_within_5_deg": null
+   },
+   "then polished": {
+    "rotation_deg": 0.01924683231750888,
+    "direction_deg": null,
+    "direction_within_5_deg": null
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.016190463081304403,
+    "direction_deg": null,
+    "direction_within_5_deg": null
+   },
+   "median_share": 0.975,
+   "flagged": 1.0
+  }
+ },
+ "outliers": {
+  "0.0": {
+   "eight-point RANSAC": {
+    "rotation_deg": 0.13875468226018467,
+    "direction_deg": 1.6721271745287523,
+    "direction_within_5_deg": 0.8,
+    "samples": 192.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.17981008321532244,
+    "direction_deg": 2.0330072858282104,
+    "direction_within_5_deg": 0.92,
+    "samples": 64.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.22300233782200685,
+    "direction_deg": 2.1589355423095418,
+    "direction_within_5_deg": 0.8
+   }
+  },
+  "0.2": {
+   "eight-point RANSAC": {
+    "rotation_deg": 0.18198323584758808,
+    "direction_deg": 2.434870831698328,
+    "direction_within_5_deg": 0.72,
+    "samples": 864.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.22790187132125916,
+    "direction_deg": 1.9893786727670655,
+    "direction_within_5_deg": 0.88,
+    "samples": 64.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.2237177988516651,
+    "direction_deg": 1.8713007652430766,
+    "direction_within_5_deg": 0.92
+   }
+  },
+  "0.4": {
+   "eight-point RANSAC": {
+    "rotation_deg": 0.18359470949218942,
+    "direction_deg": 3.444939021209213,
+    "direction_within_5_deg": 0.72,
+    "samples": 5440.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.2200280595679135,
+    "direction_deg": 1.8754725667747794,
+    "direction_within_5_deg": 0.94,
+    "samples": 192.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.2235511940456657,
+    "direction_deg": 2.0101847936215385,
+    "direction_within_5_deg": 0.9
+   }
+  },
+  "0.5": {
+   "eight-point RANSAC": {
+    "rotation_deg": 0.2521071176049839,
+    "direction_deg": 7.0994118828673205,
+    "direction_within_5_deg": 0.44,
+    "samples": 20032.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.28439372199443713,
+    "direction_deg": 1.8315649421499263,
+    "direction_within_5_deg": 0.92,
+    "samples": 448.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.1856954442083309,
+    "direction_deg": 2.174901883669995,
+    "direction_within_5_deg": 0.9
+   }
+  },
+  "0.6": {
+   "eight-point RANSAC": {
+    "rotation_deg": 0.5558590936648824,
+    "direction_deg": 11.211367852216757,
+    "direction_within_5_deg": 0.3,
+    "samples": 20032.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.23957328320302274,
+    "direction_deg": 2.4046690921087546,
+    "direction_within_5_deg": 0.94,
+    "samples": 1280.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.2763000467114004,
+    "direction_deg": 2.4711850309168018,
+    "direction_within_5_deg": 0.82
+   }
+  },
+  "0.7": {
+   "eight-point RANSAC": {
+    "rotation_deg": 1.4072524936463906,
+    "direction_deg": 69.51527714928258,
+    "direction_within_5_deg": 0.04,
+    "samples": 20032.0
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.19978728585394945,
+    "direction_deg": 2.1151143867118005,
+    "direction_within_5_deg": 0.9,
+    "samples": 4864.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.5190896402632073,
+    "direction_deg": 6.455059753779189,
+    "direction_within_5_deg": 0.44
+   }
+  }
+ },
+ "against_opencv": {
+  "sideways": {
+   "eight-point RANSAC, polished": {
+    "rotation_deg": 0.052090595330521745,
+    "direction_deg": 0.49750283116838584,
+    "direction_within_5_deg": 0.97
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.25341465444513256,
+    "direction_deg": 1.5934940185993693,
+    "direction_within_5_deg": 0.91
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.04924818435427039,
+    "direction_deg": 0.45066410842386406,
+    "direction_within_5_deg": 1.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.24973533043908935,
+    "direction_deg": 2.079749877946868,
+    "direction_within_5_deg": 0.93
+   }
+  },
+  "forward": {
+   "eight-point RANSAC, polished": {
+    "rotation_deg": 0.025299028448620628,
+    "direction_deg": 0.3941035623478049,
+    "direction_within_5_deg": 0.98
+   },
+   "five-point RANSAC": {
+    "rotation_deg": 0.08986580269779287,
+    "direction_deg": 1.309421228238432,
+    "direction_within_5_deg": 0.96
+   },
+   "five-point RANSAC, polished": {
+    "rotation_deg": 0.02377516236178743,
+    "direction_deg": 0.40595037915313437,
+    "direction_within_5_deg": 1.0
+   },
+   "OpenCV five-point RANSAC": {
+    "rotation_deg": 0.08989082916025903,
+    "direction_deg": 1.7142567023963116,
+    "direction_within_5_deg": 1.0
+   }
+  }
+ },
+ "minutes": 6.051443680127462
+}
